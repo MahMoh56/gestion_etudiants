@@ -1,0 +1,21 @@
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+
+# Bases de données et sauvegardes
+*.db
+*.sqlite
+*.sqlite3
+
+# Sauvegardes automatiques Jupyter
+.ipynb_checkpoints/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
